@@ -1,0 +1,237 @@
+.results-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  background: linear-gradient(to right, var(--surface), var(--surface-secondary));
+}
+
+.candidate-info h3, .exam-info h3 {
+  margin: 0.25rem 0;
+  font-size: 1.25rem;
+  color: var(--primary-dark);
+}
+
+.candidate-id, .exam-date {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.result-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2rem;
+  border-radius: var(--radius-lg);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.result-badge.pass {
+  background: var(--success-bg);
+  color: var(--success);
+  border: 2px solid rgba(16, 185, 129, 0.2);
+}
+
+.result-badge.fail {
+  background: var(--danger-bg);
+  color: var(--danger);
+  border: 2px solid rgba(239, 68, 68, 0.2);
+}
+
+.results-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.score-overview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.score-circle-container {
+  width: 200px;
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.circular-chart {
+  display: block;
+  margin: 0 auto;
+  max-width: 80%;
+  max-height: 250px;
+}
+
+.circle-bg {
+  fill: none;
+  stroke: var(--surface-secondary);
+  stroke-width: 2.5;
+}
+
+.circle {
+  fill: none;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  animation: progress 1s ease-out forwards;
+}
+
+.circular-chart.blue .circle {
+  stroke: var(--primary);
+}
+
+.circular-chart.orange .circle {
+  stroke: var(--warning);
+}
+
+@keyframes progress {
+  0% { stroke-dasharray: 0 100; }
+}
+
+.percentage {
+  fill: var(--text-main);
+  font-family: var(--font-outfit);
+  font-weight: 700;
+  font-size: 0.4em;
+  text-anchor: middle;
+}
+
+.passing-criteria {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 1rem;
+}
+
+.score-details h3 {
+  margin-bottom: 1rem;
+}
+
+.performance-desc {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+.certificate-prompt {
+  background: rgba(37, 99, 235, 0.05);
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.award-icon {
+  background: white;
+  padding: 1rem;
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+}
+
+.prompt-text h4 {
+  margin: 0 0 0.25rem 0;
+  color: var(--primary-dark);
+}
+
+.prompt-text p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.section-breakdown {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-header-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.section-header-title h3 {
+  margin: 0;
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.sections-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.section-info {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+}
+
+.section-name {
+  color: var(--text-main);
+}
+
+.section-score {
+  color: var(--text-muted);
+}
+
+.progress-bar-bg {
+  height: 8px;
+  background: var(--surface-secondary);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 1s ease-in-out;
+}
+
+.progress-bar-fill.good { background: var(--success); }
+.progress-bar-fill.average { background: var(--warning); }
+.progress-bar-fill.poor { background: var(--danger); }
+
+.results-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .results-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .results-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

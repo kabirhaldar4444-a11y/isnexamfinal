@@ -1,0 +1,162 @@
+.verify-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.verify-header {
+  margin-bottom: 1rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.verify-header h2 {
+  color: var(--primary-dark);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 1.125rem;
+}
+
+.verify-card {
+  padding: 2.5rem;
+}
+
+.search-input-wrapper {
+  position: relative;
+  display: flex;
+  gap: 1rem;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.verify-input {
+  padding-left: 3rem;
+  font-family: monospace;
+  font-size: 1.125rem;
+  letter-spacing: 0.05em;
+  flex: 1;
+}
+
+.input-hint {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 0.75rem;
+}
+
+.result-card {
+  padding: 3rem;
+}
+
+.valid-result {
+  border-top: 4px solid var(--success);
+}
+
+.invalid-result {
+  border-top: 4px solid var(--danger);
+}
+
+.result-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.status-icon {
+  display: inline-flex;
+  margin-bottom: 1rem;
+}
+
+.status-icon.success {
+  color: var(--success);
+}
+
+.status-icon.danger {
+  color: var(--danger);
+}
+
+.result-header h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.result-header p {
+  color: var(--text-muted);
+}
+
+.result-details {
+  background: var(--surface-secondary);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px dashed var(--border);
+  padding-bottom: 0.75rem;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.detail-label {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.detail-value {
+  font-weight: 600;
+  color: var(--text-main);
+  text-align: right;
+}
+
+.detail-value.highlight {
+  color: var(--primary);
+}
+
+@media (max-width: 640px) {
+  .search-input-wrapper {
+    flex-direction: column;
+  }
+  
+  .search-input-wrapper .btn {
+    width: 100%;
+  }
+  
+  .detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  
+  .detail-value {
+    text-align: left;
+  }
+}
